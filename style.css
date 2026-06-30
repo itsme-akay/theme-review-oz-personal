@@ -1,0 +1,20 @@
+/*
+Theme Name: OZ Personal
+Theme URI: https://ozwebexpert.com/themes/oz-personal/
+Author: Grigory Frolov
+Author URI: https://ozwebexpert.com
+Description: A calm, Spotlight-inspired personal site theme — home with toggleable blocks, blog with reading progress and auto table of contents, projects, portfolio and services (with case-study singles), testimonials, and contact. Light/dark/system colour modes with live accent presets, self-hosted Inter, a compiled Tailwind build, and accessibility/SEO baked in.
+Version: 1.0.0
+Requires at least: 6.4
+Tested up to: 6.7
+Requires PHP: 8.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: oz-personal
+Tags: blog, portfolio, photography, custom-colors, custom-logo, custom-menu, featured-images, full-width-template, sticky-post, threaded-comments, translation-ready
+*/
+
+/* Actual styling lives in:
+   - assets/css/theme.css     (design tokens + @font-face + component helpers)
+   - assets/css/tailwind.css  (compiled Tailwind utilities — run `npm run build`)
+   Both are enqueued from functions.php. This file only carries the theme header. */

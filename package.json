@@ -1,0 +1,13 @@
+{
+  "name": "oz-personal",
+  "version": "1.0.0",
+  "description": "OZ Personal — WordPress theme (Spotlight-inspired). Tailwind build tooling.",
+  "private": true,
+  "scripts": {
+    "build": "tailwindcss -i ./src/tailwind-input.css -o ./assets/css/tailwind.css --minify",
+    "watch": "tailwindcss -i ./src/tailwind-input.css -o ./assets/css/tailwind.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}
